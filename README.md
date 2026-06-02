@@ -1,10 +1,22 @@
-# MY-FRIST-REPO
+## what I Learned Today 
+I am currently attending a GitHub workshop.
+Today I l learned about:
+-Verstion control
+-Creating  repository
+-The edit-commit-push cycle
 
-# My frist Repository
-A beginnrr Github project
-Created during the workshop .
+My GitHUb profile:https://github.com/malshi2005
 
 
-## About Me
-My name is **Sara** . 
-I am learning GitHub .
+
+
+
+
+
+
+
+
+
+
+
+t
